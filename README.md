@@ -22,3 +22,13 @@ fetch date. Updates are manual: review upstream, then replace the copy.
 | wechat-ad.js | WeChat official-account ad removal | NobyDa/Script |
 
 All rights belong to the original authors. For personal use only.
+| xmind.js | Xmind subscription response rewrite (deobfuscated) | I-am-R-E/Functional-Store-Hub |
+| weibo-launch.js / weibo-ad.js | Weibo ad removal | yichahucha/surge |
+| daylio.js | Daylio Premium receipt rewrite (bundle guard added) | Marol62926/MarScrpt |
+| aptv.js | APTV Pro entitlement rewrite (deobfuscated, rewritten) | 89996462/Quantumult-X |
+| baidu-library.js | Baidu Wenku VIP rewrite (own uid preserved) | 510004015/Quantumult_X |
+| alidrive.js | Aliyun Drive SVIP/purify rewrite (promo removed) | chxm1023/Rewrite |
+| kuwo.js | Kuwo Music ad removal / VIP (agreement gate removed; sends data to author's server, see header) | Yuheng0101/X |
+| dualsub.js | Bilingual subtitles (Google/DeepL translation) | Neurogram-R/Quantumult-X |
+| tiktok-jp.conf | TikTok JP region rules (no script) | Semporia/TikTok-Unlock |
+| safe-redirect.conf | SafeRedirect rules (no script, $35 bug fixed) | blackmatrix7/ios_rule_script |
