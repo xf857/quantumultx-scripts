@@ -32,3 +32,6 @@ All rights belong to the original authors. For personal use only.
 | dualsub.js | Bilingual subtitles (Google/DeepL translation) | Neurogram-R/Quantumult-X |
 | tiktok-jp.conf | TikTok JP region rules (no script) | Semporia/TikTok-Unlock |
 | safe-redirect.conf | SafeRedirect rules (no script, $35 bug fixed) | blackmatrix7/ios_rule_script |
+
+## 形态说明（2026-12-15）
+重写规则以远程 snippet 形态引用：配置 [rewrite_remote] 逐条引用本仓库 *.conf（tag 为中文名），snippet 内含 hostname 与规则，脚本指向本仓库 *.js。在 Quantumult X「引用资源-重写」列表中逐条可见、可单独开关。本地 [rewrite_local] 只保留混淆不可复制的 PornHub、问真与 sub-store 固定版。
